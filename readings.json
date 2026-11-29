@@ -14288,5 +14288,31 @@
             "title": "Franciscan Priest (1394-1476)",
             "profile_link": "https://dailygospel.org/AM/display-saint/d3a6a3b0-cdea-45b6-839b-5b4ec71d567f"
         }
+    },
+    "2026-11-29": {
+        "liturgical_week": "First Sunday of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah63,16b-17.19b.64,2b-7.",
+                "reading": "You, LORD, are our father,our redeemer you are named forever.\nWhy do you let us wander, O LORD, from your ways, and harden our hearts so that we fear you not? Return for the sake of your servants, the tribes of your heritage.\nToo long have we been like those you do not rule, who do not bear your name. Oh, that you would rend the heavens and come down, with the mountains quaking before you,\nWhile you wrought awesome deeds we could not hope for,\nsuch as they had not heard of from of old. No ear has ever heard, no eye ever seen, any God but you doing such deeds for those who wait for him.\nWould that you might meet us doing right, that we were mindful of you in our ways! Behold, you are angry, and we are sinful;\nall of us have become like unclean men, all our good deeds are like polluted rags; We have all withered like leaves, and our guilt carries us away like the wind.\nThere is none who calls upon your name, who rouses himself to cling to you; For you have hidden your face from us and have delivered us up to our guilt.\nYet, O LORD, you are our father; we are the clay and you the potter: we are all the work of your hands."
+            },
+            "Psalm": {
+                "title": "Psalms80(79),2-3.15-16.18-19.",
+                "reading": "Shepherd of Israel, listen!From your throne upon the cherubim, shine forth\nRouse your power,come to save us.\nOnce again, O LORD of hosts,look down from heaven, and see:take care of this vine,\nand protect what your right hand has plantedthe son of man whom you yourself made strong.\nMay your help be with the man of your right hand,with the son of man whom you yourself made strong.\nThen we will no more withdraw from you;give us new life, and we will call upon your name."
+            },
+            "Second_Reading": {
+                "title": "First Letter to the Corinthians1,3-9.",
+                "reading": "Grace to you and peace from God our Father and the Lord Jesus Christ.\nI give thanks to my God always on your account for the grace of God bestowed on you in Christ Jesus,\nthat in him you were enriched in every way, with all discourse and all knowledge,\nas the testimony to Christ was confirmed among you,\nso that you are not lacking in any spiritual gift as you wait for the revelation of our Lord Jesus Christ.\nHe will keep you firm to the end, irreproachable on the day of our Lord Jesus (Christ).\nGod is faithful, and by him you were called to fellowship with his Son, Jesus Christ our Lord."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Mark13,33-37.",
+                "reading": "Be watchful! Be alert! You do not know when the time will come.\nIt is like a man traveling abroad. He leaves home and places his servants in charge, each with his work, and orders the gatekeeper to be on the watch.\nWatch, therefore; you do not know when the lord of the house is coming, whether in the evening, or at midnight, or at cockcrow, or in the morning.\nMay he not come suddenly and find you sleeping.\nWhat I say to you, I say to all: 'Watch!'\""
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Saturninus",
+            "title": "Bishop and Martyr († 250)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/d27575b4-9c4a-4720-864a-63eb279e270f"
+        }
     }
 }
