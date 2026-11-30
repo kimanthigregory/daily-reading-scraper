@@ -14314,5 +14314,27 @@
             "title": "Bishop and Martyr († 250)",
             "profile_link": "https://dailygospel.org/AM/display-saint/d27575b4-9c4a-4720-864a-63eb279e270f"
         }
+    },
+    "2026-11-30": {
+        "liturgical_week": "Saint Andrew, apostle - Feast",
+        "readings": {
+            "First_Reading": {
+                "title": "Letter to the Romans10,9-18.",
+                "reading": "Brothers and sisters: If you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.\nFor one believes with the heart and so is justified, and one confesses with the mouth and so is saved.\nFor the scripture says, \"No one who believes in him will be put to shame.\"\nFor there is no distinction between Jew and Greek; the same Lord is Lord of all, enriching all who call upon him.\nFor \"everyone who calls on the name of the Lord will be saved.\"\nBut how can they call on him in whom they have not believed? And how can they believe in him of whom they have not heard? And how can they hear without someone to preach?\nAnd how can people preach unless they are sent? As it is written, \"How beautiful are the feet of those who bring (the) good news!\"\nBut not everyone has heeded the good news; for Isaiah says, \"Lord, who has believed what was heard from us?\"\nThus faith comes from what is heard, and what is heard comes through the word of Christ.\nBut I ask, did they not hear? Certainly they did; for \"Their voice has gone forth to all the earth, and their words to the ends of the world.\""
+            },
+            "Psalm": {
+                "title": "Psalms19(18),2-3.4-5.",
+                "reading": "The heavens declare the glory of God;and the firmament proclaims his handiwork.\nDay pours out the word to day,and night to night imparts knowledge.\nNot a word nor a discoursewhose voice is not heard;\nThrough all the earth their voice resounds,and to the ends of the world, their message."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Matthew4,18-22.",
+                "reading": "As Jesus was walking by the Sea of Galilee, he saw two brothers, Simon who is called Peter, and his brother Andrew, casting a net into the sea; they were fishermen.\nHe said to them, \"Come after me, and I will make you fishers of men.\"\nAt once they left their nets and followed him.\nHe walked along from there and saw two other brothers, James, the son of Zebedee, and his brother John. They were in a boat, with their father Zebedee, mending their nets. He called them,\nand immediately they left their boat and their father and followed him."
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Andrew",
+            "title": "Apostle",
+            "profile_link": "https://dailygospel.org/AM/display-saint/3d68d6a5-ed0c-4bdd-ac02-11963fdbc4fd"
+        }
     }
 }
