@@ -14424,5 +14424,31 @@
             "title": "Abbot (439-532)",
             "profile_link": "https://dailygospel.org/AM/display-saint/41c94ebe-2914-44a3-8436-b177b92edf4b"
         }
+    },
+    "2026-12-06": {
+        "liturgical_week": "Second Sunday of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah40,1-5.9-11.",
+                "reading": "Comfort, give comfort to my people, says your God.\nSpeak tenderly to Jerusalem, and proclaim to her that her service is at an end, her guilt is expiated; Indeed, she has received from the hand of the LORD double for all her sins.\nA voice cries out: In the desert prepare the way of the LORD! Make straight in the wasteland a highway for our God!\nEvery valley shall be filled in, every mountain and hill shall be made low; The rugged land shall be made a plain, the rough country, a broad valley.\nThen the glory of the LORD shall be revealed, and all mankind shall see it together; for the mouth of the LORD has spoken.\nGo up onto a high mountain, Zion, herald of glad tidings; Cry out at the top of your voice, Jerusalem, herald of good news! Fear not to cry out and say to the cities of Judah: Here is your God!\nHere comes with power the Lord GOD, who rules by his strong arm; Here is his reward with him, his recompense before him.\nLike a shepherd he feeds his flock; in his arms he gathers the lambs, Carrying them in his bosom, and leading the ewes with care."
+            },
+            "Psalm": {
+                "title": "Psalms85(84),9ab-10.11-12.13-14.",
+                "reading": "I will hear what God proclaims;\nthe LORD –for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,glory dwelling in our land.\nKindness and truth shall meet;justice and peace shall kiss.\nTruth shall spring out of the earth,and justice shall look down from heaven.\nThe LORD himself will give his benefits;our land shall yield its increase.\nJustice shall walk before him,and salvation, along the way of his steps."
+            },
+            "Second_Reading": {
+                "title": "second Letter of Peter3,8-14.",
+                "reading": "But do not ignore this one fact, beloved, that with the Lord one day is like a thousand years and a thousand years like one day.\nThe Lord does not delay his promise, as some regard \"delay,\" but he is patient with you, not wishing that any should perish but that all should come to repentance.\nBut the day of the Lord will come like a thief, and then the heavens will pass away with a mighty roar and the elements will be dissolved by fire, and the earth and everything done on it will be found out.\nSince everything is to be dissolved in this way, what sort of persons ought (you) to be, conducting yourselves in holiness and devotion,\nwaiting for and hastening the coming of the day of God, because of which the heavens will be dissolved in flames and the elements melted by fire.\nBut according to his promise we await new heavens and a new earth in which righteousness dwells.\nTherefore, beloved, since you await these things, be eager to be found without spot or blemish before him, at peace."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Mark1,1-8.",
+                "reading": "The beginning of the gospel of Jesus Christ (the Son of God).\nAs it is written in Isaiah the prophet: \"Behold, I am sending my messenger ahead of you; he will prepare your way.\nA voice of one crying out in the desert: 'Prepare the way of the Lord, make straight his paths.'\"\nJohn (the) Baptist appeared in the desert proclaiming a baptism of repentance for the forgiveness of sins.\nPeople of the whole Judean countryside and all the inhabitants of Jerusalem were going out to him and were being baptized by him in the Jordan River as they acknowledged their sins.\nJohn was clothed in camel's hair, with a leather belt around his waist. He fed on locusts and wild honey.\nAnd this is what he proclaimed: \"One mightier than I is coming after me. I am not worthy to stoop and loosen the thongs of his sandals.\nI have baptized you with water; he will baptize you with the holy Spirit.\""
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Nicholas of Bari",
+            "title": "(† 342)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/cc5a01bc-61b3-4525-b930-dad062dba94a"
+        }
     }
 }
