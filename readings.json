@@ -14472,5 +14472,31 @@
             "title": "Bishop and Doctor of the Church",
             "profile_link": "https://dailygospel.org/AM/display-saint/4729ed74-ea0b-4047-b950-1d3f19a9605c"
         }
+    },
+    "2026-12-08": {
+        "liturgical_week": "Immaculate Conception of the Virgin Mary - Solemnity",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Genesis3,9-15.20.",
+                "reading": "The LORD God called to the Adam and asked him, “Where are you?”\nHe answered, \"I heard you in the garden; but I was afraid, because I was naked, so I hid myself.\"\nThen he asked, \"Who told you that you were naked? You have eaten, then, from the tree of which I had forbidden you to eat!\"\nThe man replied, \"The woman whom you put here with me--she gave me fruit from the tree, so I ate it.\"\nThe LORD God then asked the woman, \"Why did you do such a thing?\" The woman answered, \"The serpent tricked me into it, so I ate it.\"\nThen the LORD God said to the serpent: \"Because you have done this, you shall be banned from all the animals and from all the wild creatures; On your belly shall you crawl, and dirt shall you eat all the days of your life.\nI will put enmity between you and the woman, and between your offspring and hers; He will strike at your head, while you strike at his heel.\"\nThe man called his wife Eve, because she became the mother of all the living."
+            },
+            "Psalm": {
+                "title": "Psalms98(97),1.2-3ab.3bc-4.",
+                "reading": "Sing to the LORD a new song,for he has done wondrous deeds;His right hand has won victory for him,his holy arm.\nThe LORD has made his salvation known:in the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\ntoward the house of Israel.\nAll the ends of the earth have seen\nSing joyfully to the LORD, all you lands;break into song; sing praise."
+            },
+            "Second_Reading": {
+                "title": "Letter to the Ephesians1,3-6.11-12.",
+                "reading": "Brothers and sisters: Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavens,\nas he chose us in him, before the foundation of the world, to be holy and without blemish before him. In love\nhe destined us for adoption to himself through Jesus Christ, in accord with the favor of his will,\nfor the praise of the glory of his grace that he granted us in the beloved.\nIn him we were also chosen, destined in accord with the purpose of the one who accomplishes all things according to the intention of his will,\nso that we might exist for the praise of his glory, we who first hoped in Christ."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Luke1,26-38.",
+                "reading": "In the sixth month, the angel Gabriel was sent from God to a town of Galilee called Nazareth,\nto a virgin betrothed to a man named Joseph, of the house of David, and the virgin's name was Mary.\nAnd coming to her, he said, \"Hail, full of grace! The Lord is with you.\"\nBut she was greatly troubled at what was said and pondered what sort of greeting this might be.\nThen the angel said to her, \"Do not be afraid, Mary, for you have found favor with God.\nBehold, you will conceive in your womb and bear a son, and you shall name him Jesus.\nHe will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father,\nand he will rule over the house of Jacob forever, and of his kingdom there will be no end.\"\nBut Mary said to the angel, \"How can this be, since I have no relations with a man?\"\nAnd the angel said to her in reply, \"The Holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God.\nAnd behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren;\nfor nothing will be impossible for God.\"\nMary said, \"Behold, I am the handmaid of the Lord. May it be done to me according to your word.\" Then the angel departed from her."
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Narcisa de Jesús Martillo Morán",
+            "title": "Layperson",
+            "profile_link": "https://dailygospel.org/AM/display-saint/a32ee266-48b4-4db9-8c8f-bc9af3bbdf73"
+        }
     }
 }
