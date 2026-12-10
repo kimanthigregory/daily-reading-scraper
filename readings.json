@@ -14520,5 +14520,27 @@
             "title": "Marian Visionary (1474-1548)",
             "profile_link": "https://dailygospel.org/AM/display-saint/b5694b28-5d3a-4749-b8fc-3f01f0ae61e5"
         }
+    },
+    "2026-12-10": {
+        "liturgical_week": "Thursday of the Second week of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah41,13-20.",
+                "reading": "I am the LORD, your God, who grasp your right hand; It is I who say to you, \"Fear not, I will help you.\"\nFear not, O worm Jacob, O maggot Israel; I will help you, says the LORD; your redeemer is the Holy One of Israel.\nI will make of you a threshing sledge, sharp, new, and double-edged, To thresh the mountains and crush them, to make the hills like chaff.\nWhen you winnow them, the wind shall carry them off and the storm shall scatter them. But you shall rejoice in the LORD, and glory in the Holy One of Israel.\nThe afflicted and the needy seek water in vain, their tongues are parched with thirst. I, the LORD, will answer them; I, the God of Israel, will not forsake them.\nI will open up rivers on the bare heights, and fountains in the broad valleys; I will turn the desert into a marshland, and the dry ground into springs of water.\nI will plant in the desert the cedar, acacia, myrtle, and olive; I will set in the wasteland the cypress, together with the plane tree and the pine,\nThat all may see and know, observe and understand, That the hand of the LORD has done this, the Holy One of Israel has created it."
+            },
+            "Psalm": {
+                "title": "Psalms145(144),1.9.10-11.12-13ab.",
+                "reading": "I will extol you, O my God and King,and I will bless your name forever and ever.\nThe LORD is good to alland compassionate toward all his works.\nLet all your works give you thanks, O LORD,and let your faithful ones bless you.\nLet them discourse of the glory of your Kingdomand speak of your might.\nMaking known to men your mightand the glorious splendor of your Kingdom.\nYour Kingdom is a Kingdom for all ages,\nand your dominion endures through all generations."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Matthew11,11-15.",
+                "reading": "Jesus said to the crowds: \"Amen, I say to you, among those born of women there has been none greater than John the Baptist; yet the least in the kingdom of heaven is greater than he.\nFrom the days of John the Baptist until now, the kingdom of heaven suffers violence, and the violent are taking it by force.\nAll the prophets and the law prophesied up to the time of John.\nAnd if you are willing to accept it, he is Elijah, the one who is to come.\nWhoever has ears ought to hear.\""
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Eulalia",
+            "title": "Virgin and Martyr († 304)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/547d1fa6-b3a0-4053-b64d-be79fcbe50f1"
+        }
     }
 }
