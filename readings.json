@@ -14542,5 +14542,27 @@
             "title": "Virgin and Martyr († 304)",
             "profile_link": "https://dailygospel.org/AM/display-saint/547d1fa6-b3a0-4053-b64d-be79fcbe50f1"
         }
+    },
+    "2026-12-11": {
+        "liturgical_week": "Friday of the Second week of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah48,17-19.",
+                "reading": "Thus says the LORD, your redeemer, the Holy One of Israel: I, the LORD, your God, teach you what is for your good, and lead you on the way you should go.\nIf you would hearken to my commandments, your prosperity would be like a river, and your vindication like the waves of the sea;\nYour descendants would be like the sand, and those born of your stock like its grains, Their name never cut off or blotted out from my presence."
+            },
+            "Psalm": {
+                "title": "Psalms1,1-2.3.4.6.",
+                "reading": "Blessed the man who follows notthe counsel of the wickedNor walks in the way of sinners,nor sits in the company of the insolent,\nBut delights in the law of the LORDand meditates on his law day and night.\nHe is like a treeplanted near running water,that yields its fruit in due season,and whose leaves never fade.Whatever he does, prospers.\nNot so, the wicked, not so;they are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,but the way of the wicked vanishes."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Matthew11,16-19.",
+                "reading": "Jesus said to the crowds: “To what shall I compare this generation? It is like children who sit in marketplaces and call to one another,\n'We played the flute for you, but you did not dance, we sang a dirge but you did not mourn.'\nFor John came neither eating nor drinking, and they said, 'He is possessed by a demon.'\nThe Son of Man came eating and drinking and they said, 'Look, he is a glutton and a drunkard, a friend of tax collectors and sinners.' But wisdom is vindicated by her works.\""
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. María Maravillas de Jesús",
+            "title": "(1891-1974)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/7c605316-a55f-497e-9494-1a95bfd09a60"
+        }
     }
 }
