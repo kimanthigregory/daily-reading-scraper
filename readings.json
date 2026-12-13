@@ -14586,5 +14586,31 @@
             "title": "Abbot (565-622)",
             "profile_link": "https://dailygospel.org/AM/display-saint/83932f83-baad-4b48-9b4c-8ecf6842481f"
         }
+    },
+    "2026-12-13": {
+        "liturgical_week": "Third Sunday of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah61,1-2a.10-11.",
+                "reading": "The spirit of the Lord GOD is upon me, because the LORD has anointed me; He has sent me to bring glad tidings to the lowly, to heal the brokenhearted, To proclaim liberty to the captives and release to the prisoners,\nTo announce a year of favor from the LORD and a day of vindication by our God, to comfort all who mourn;\nI rejoice heartily in the LORD, in my God is the joy of my soul; For he has clothed me with a robe of salvation, and wrapped me in a mantle of justice, Like a bridegroom adorned with a diadem, like a bride bedecked with her jewels.\nAs the earth brings forth its plants, and a garden makes its growth spring up, So will the Lord GOD make justice and praise spring up before all the nations."
+            },
+            "Psalm": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Luke1,46-48.49-50.53-54.",
+                "reading": "Mary said: \"My soul proclaims the greatness of the Lord;\nmy spirit rejoices in God my savior.\nFor he has looked with favor on his lowly servant;from this day all generations will call me blessed.\nThe Almighty has done great things for me,and holy is his name.\nHe has mercy on those who fear himin every generation.\nHe has filled the hungry with good things;and the rich he has sent away empty.\nHe has come to the help of his servant Israel ,remembering his promise of mercy,"
+            },
+            "Second_Reading": {
+                "title": "First Letter to the Thessalonians5,16-24.",
+                "reading": "Rejoice always.\nPray without ceasing.\nIn all circumstances give thanks, for this is the will of God for you in Christ Jesus.\nDo not quench the Spirit.\nDo not despise prophetic utterances.\nTest everything; retain what is good.\nRefrain from every kind of evil.\nMay the God of peace himself make you perfectly holy and may you entirely, spirit, soul, and body, be preserved blameless for the coming of our Lord Jesus Christ.\nThe one who calls you is faithful, and he will also accomplish it."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint John1,6-8.19-28.",
+                "reading": "A man named John was sent from God.\nHe came for testimony, to testify to the light, so that all might believe through him.\nHe was not the light, but came to testify to the light.\nAnd this is the testimony of John. When the Jews from Jerusalem sent priests and Levites (to him) to ask him, \"Who are you?\"\nhe admitted and did not deny it, but admitted, \"I am not the Messiah.\"\nSo they asked him, \"What are you then? Are you Elijah?\" And he said, \"I am not.\" \"Are you the Prophet?\" He answered, \"No.\"\nSo they said to him, \"Who are you, so we can give an answer to those who sent us? What do you have to say for yourself?\"\nHe said: \"I am 'the voice of one crying out in the desert, \"Make straight the way of the Lord,\"' as Isaiah the prophet said.\"\nSome Pharisees were also sent.\nThey asked him, \"Why then do you baptize if you are not the Messiah or Elijah or the Prophet?\"\nJohn answered them, \"I baptize with water; but there is one among you whom you do not recognize,\nthe one who is coming after me, whose sandal strap I am not worthy to untie.\"\nThis happened in Bethany across the Jordan, where John was baptizing."
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Lucy",
+            "title": "Virgin and Martyr († c. 304)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/4206cfd1-a8b6-43d4-b7c7-8acb5acb4ba7"
+        }
     }
 }
