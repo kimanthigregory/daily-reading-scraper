@@ -14656,5 +14656,27 @@
             "title": "Foundress (1587-1651)",
             "profile_link": "https://dailygospel.org/AM/display-saint/b82832b3-71d2-4177-8175-b71a5bb7b753"
         }
+    },
+    "2026-12-16": {
+        "liturgical_week": "Wednesday of the Third week of Advent",
+        "readings": {
+            "First_Reading": {
+                "title": "Book of Isaiah45,6b-8.18.21b-25.",
+                "reading": "I am the LORD, there is no other;\nI form the light, and create the darkness, I make well-being and create woe; I, the LORD, do all these things.\nLet justice descend, O heavens, like dew from above, like gentle rain let the skies drop it down. Let the earth open and salvation bud forth; let justice also spring up! I, the LORD, have created this.\nFor thus says the LORD, The creator of the heavens, who is God, The designer and maker of the earth who established it, Not creating it to be a waste, but designing it to be lived in: I am the LORD, and there is no other.\nCome here and declare in counsel together: Who announced this from the beginning and foretold it from of old? Was it not I, the LORD, besides whom there is no other God? There is no just and saving God but me.\nTurn to me and be safe, all you ends of the earth, for I am God; there is no other!\nBy myself I swear, uttering my just decree and my unalterable word: To me every knee shall bend; by me every tongue shall swear,\nSaying, \"Only in the LORD are just deeds and power. Before him in shame shall come all who vent their anger against him.\nIn the LORD shall be the vindication and the glory of all the descendants of Israel.\""
+            },
+            "Psalm": {
+                "title": "Psalms85(84),9ab-10.11-12.13-14.",
+                "reading": "I will hear what God proclaims;\nthe LORD –for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,glory dwelling in our land.\nKindness and truth shall meet;justice and peace shall kiss.\nTruth shall spring out of the earth,and justice shall look down from heaven.\nThe LORD himself will give his benefits;our land shall yield its increase.\nJustice shall walk before him,and salvation, along the way of his steps."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Luke7,19-23.",
+                "reading": "At that time John summoned two of his disciples and sent them to the Lord to ask, \"Are you the one who is to come, or should we look for another?\"\nWhen the men came to him, they said, \"John the Baptist has sent us to you to ask, 'Are you the one who is to come, or should we look for another?'\"\nAt that time he cured many of their diseases, sufferings, and evil spirits; he also granted sight to many who were blind.\nAnd he said to them in reply, \"Go and tell John what you have seen and heard: the blind regain their sight, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor have the good news proclaimed to them.\nAnd blessed is the one who takes no offense at me.\""
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Eusebius",
+            "title": "Bishop († c. 371)",
+            "profile_link": "https://dailygospel.org/AM/display-saint/a06076fa-814f-4027-aad1-a41bf410e4f0"
+        }
     }
 }
