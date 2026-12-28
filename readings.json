@@ -14928,5 +14928,27 @@
             "title": "The First Martyr",
             "profile_link": "https://dailygospel.org/AM/display-saint/bcf23d1a-0e30-42ae-80f3-0cc1f89ec3cc"
         }
+    },
+    "2026-12-28": {
+        "liturgical_week": "The Holy Innocents, martyrs - Feast",
+        "readings": {
+            "First_Reading": {
+                "title": "First Letter of John1,5-10.2,1-2.",
+                "reading": "Beloved: This is the message that we have heard from him and proclaim to you: God is light, and in him there is no darkness at all.\nIf we say, \"We have fellowship with him,\" while we continue to walk in darkness, we lie and do not act in truth.\nBut if we walk in the light as he is in the light, then we have fellowship with one another, and the blood of his Son Jesus cleanses us from all sin.\nIf we say, \"We are without sin,\" we deceive ourselves, and the truth is not in us.\nIf we acknowledge our sins, he is faithful and just and will forgive our sins and cleanse us from every wrongdoing.\nIf we say, \"We have not sinned,\" we make him a liar, and his word is not in us.\nMy children, I am writing this to you so that you may not commit sin. But if anyone does sin, we have an Advocate with the Father, Jesus Christ the righteous one.\nHe is expiation for our sins, and not for our sins only but for those of the whole world."
+            },
+            "Psalm": {
+                "title": "Psalms124(123),2-3.4-5.7cd-8.",
+                "reading": "Had not the LORD been with us?When men rose up against us,\nthen would they have swallowed us alive,When their fury was inflamed against us.\nThen would the waters have overwhelmed us;The torrent would have swept over us;\nover us then would have swept the raging waters.\nBroken was the snare,\nAnd we were freed.\nOur help is in the name of the LORD,who made heaven and earth."
+            },
+            "Gospel": {
+                "title": "Holy Gospel of Jesus Christ according to Saint Matthew2,13-18.",
+                "reading": "When the Magi had departed, behold, the angel of the Lord appeared to Joseph in a dream and said, \"Rise, take the child and his mother, flee to Egypt, and stay there until I tell you. Herod is going to search for the child to destroy him.\"\nJoseph rose and took the child and his mother by night and departed for Egypt.\nHe stayed there until the death of Herod, that what the Lord had said through the prophet might be fulfilled, \"Out of Egypt I called my son.\"\nWhen Herod realized that he had been deceived by the magi, he became furious. He ordered the massacre of all the boys in Bethlehem and its vicinity two years old and under, in accordance with the time he had ascertained from the magi.\nThen was fulfilled what had been said through Jeremiah the prophet:\nA voice was heard in Ramah, sobbing and loud lamentation; Rachel weeping for her children, and she would not be consoled, since they were no more."
+            }
+        },
+        "saint_of_the_day": {
+            "name": "St. Anthony the Hermit",
+            "title": "",
+            "profile_link": "https://dailygospel.org/AM/display-saint/d59bb053-4d5e-40a2-9f07-42bf05976d69"
+        }
     }
 }
